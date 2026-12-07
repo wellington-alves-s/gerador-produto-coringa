@@ -47,7 +47,7 @@ export function ContinuarCroqui() {
     <div
       role="region"
       aria-label="Continuar o último croqui"
-      className="fixed bottom-4 left-1/2 z-30 w-[min(92vw,26rem)] -translate-x-1/2 rounded-lg bg-gray-800 p-3 text-gray-100 shadow-lg"
+      className="fixed bottom-4 left-1/2 z-30 w-[min(92vw,26rem)] -translate-x-1/2 rounded-lg bg-neutral-800 p-3 text-neutral-100 shadow-lg border border-neutral-700/60"
     >
       <div className="flex items-center justify-between gap-3">
         <span className="font-medium">Continuar?</span>
@@ -60,7 +60,7 @@ export function ContinuarCroqui() {
           </button>
         </div>
       </div>
-      <p className="mt-1 truncate text-xs text-gray-400" title={ultimo.cliente}>
+      <p className="mt-1 truncate text-xs text-neutral-400" title={ultimo.cliente}>
         {ultimo.cliente || "(sem cliente)"}
       </p>
       {erro && (

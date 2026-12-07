@@ -13,7 +13,7 @@ export function IndicadorSalvamento() {
       role="status"
       aria-live="polite"
       className={`fixed right-4 bottom-4 z-30 max-w-xs rounded-md px-3 py-2 text-sm shadow ${
-        erro ? "bg-red-700 text-white" : "bg-gray-800 text-gray-100"
+        erro ? "bg-red-700 text-white" : "bg-neutral-800 text-neutral-100"
       }`}
     >
       {texto}

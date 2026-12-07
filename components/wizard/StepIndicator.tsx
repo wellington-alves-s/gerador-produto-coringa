@@ -19,8 +19,8 @@ export function StepIndicator({ etapaAtual }: { etapaAtual: EtapaId }) {
             indice === indiceAtual
               ? "font-semibold text-red-700 dark:text-red-400"
               : indice < indiceAtual
-                ? "text-gray-500 dark:text-gray-400"
-                : "text-gray-300 dark:text-gray-600"
+                ? "text-gray-500 dark:text-neutral-400"
+                : "text-gray-300 dark:text-neutral-500"
           }
         >
           {indice + 1}. {etapa.label}

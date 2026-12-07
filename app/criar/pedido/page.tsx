@@ -28,7 +28,7 @@ export default function EtapaPedido() {
         <label className="block">
           <span className="mb-1 block text-sm font-medium">Cliente</span>
           <input
-            className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+            className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
             value={estado.pedido.cliente}
             onChange={(e) => atualizar("cliente", e.target.value)}
           />
@@ -38,7 +38,7 @@ export default function EtapaPedido() {
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Nº do Pedido</span>
             <input
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.pedido.numeroPedido}
               onChange={(e) => atualizar("numeroPedido", e.target.value)}
             />
@@ -47,7 +47,7 @@ export default function EtapaPedido() {
             <span className="mb-1 block text-sm font-medium">Data</span>
             <input
               type="date"
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.pedido.data}
               onChange={(e) => atualizar("data", e.target.value)}
             />
@@ -58,7 +58,7 @@ export default function EtapaPedido() {
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Vendedor</span>
             <input
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.pedido.vendedor}
               onChange={(e) => atualizar("vendedor", e.target.value)}
             />
@@ -66,7 +66,7 @@ export default function EtapaPedido() {
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Loja</span>
             <input
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.pedido.loja}
               onChange={(e) => atualizar("loja", e.target.value)}
             />
@@ -79,7 +79,7 @@ export default function EtapaPedido() {
           </span>
           <textarea
             rows={4}
-            className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+            className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
             value={estado.pedido.descricao}
             onChange={(e) => atualizar("descricao", e.target.value)}
           />

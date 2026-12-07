@@ -6,9 +6,9 @@ import { useUsuario } from "@/lib/usuario-cliente";
 
 type Conta = { id: number; usuario: string; nome: string; admin: boolean; ativo: boolean };
 
-const campo = "w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900";
-const cartao = "rounded-lg border border-gray-200 p-5 dark:border-gray-800";
-const botao = "rounded-md border px-3 py-1 text-sm dark:border-gray-700";
+const campo = "w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800";
+const cartao = "rounded-lg border border-gray-200 p-5 dark:border-neutral-800";
+const botao = "rounded-md border px-3 py-1 text-sm dark:border-neutral-700";
 
 async function mensagemDeErro(r: Response, padrao: string): Promise<string> {
   const corpo = await r.json().catch(() => ({}));
@@ -127,7 +127,7 @@ export default function PaginaAdmin() {
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
             <thead>
-              <tr className="border-b dark:border-gray-700">
+              <tr className="border-b dark:border-neutral-700">
                 <th className="py-2 pr-3">Usuário</th>
                 <th className="py-2 pr-3">Nome</th>
                 <th className="py-2 pr-3">Situação</th>
@@ -136,7 +136,7 @@ export default function PaginaAdmin() {
             </thead>
             <tbody>
               {contas.map((c) => (
-                <tr key={c.id} className="border-b dark:border-gray-800">
+                <tr key={c.id} className="border-b dark:border-neutral-800">
                   <td className="py-2 pr-3">{c.usuario}</td>
                   <td className="py-2 pr-3">
                     {c.nome}
@@ -204,7 +204,7 @@ export default function PaginaAdmin() {
 
         <section className={cartao}>
           <h2 className="mb-1 text-lg font-semibold">Limpeza automática</h2>
-          <p className="mb-3 text-sm text-gray-600 dark:text-gray-300">
+          <p className="mb-3 text-sm text-gray-600 dark:text-neutral-300">
             Todo dia os croquis além do limite são apagados (nunca as contas) e não voltam.
           </p>
           <form onSubmit={salvarLimpeza} className="space-y-3">

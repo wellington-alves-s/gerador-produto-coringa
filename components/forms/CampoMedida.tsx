@@ -16,7 +16,7 @@ export function CampoMedida({ campo, valor, aoAlterar, erro }: Props) {
       </span>
       <input
         inputMode="numeric"
-        className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+        className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
         value={formatarBufferMedida(buffer, casasDecimais, casasInteiras)}
         onChange={(e) => aoAlterar(atualizarBufferMedida(buffer, e.target.value, casasDecimais, casasInteiras))}
       />

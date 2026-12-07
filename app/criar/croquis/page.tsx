@@ -103,12 +103,12 @@ export default function PaginaMeusCroquis() {
   }
 
   const totalPaginas = Math.max(1, Math.ceil(total / POR_PAGINA));
-  const botao = "rounded-md border px-3 py-1 text-sm disabled:opacity-40 dark:border-gray-700";
+  const botao = "rounded-md border px-3 py-1 text-sm disabled:opacity-40 dark:border-neutral-700";
 
   return (
     <div>
       <h1 className="mb-2 text-2xl font-semibold">{admin ? "Croquis salvos" : "Meus croquis"}</h1>
-      <p className="mb-4 text-sm text-gray-600 dark:text-gray-300">
+      <p className="mb-4 text-sm text-gray-600 dark:text-neutral-300">
         Mantemos os croquis mais recentes de cada vendedor; os mais antigos são apagados automaticamente.
       </p>
 
@@ -119,7 +119,7 @@ export default function PaginaMeusCroquis() {
           onChange={(e) => setBusca(e.target.value)}
           placeholder="Buscar por cliente"
           aria-label="Buscar por cliente"
-          className="min-w-64 flex-1 rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900"
+          className="min-w-64 flex-1 rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800"
         />
         {admin && (
           <select
@@ -129,7 +129,7 @@ export default function PaginaMeusCroquis() {
               setVendedor(e.target.value);
               setPagina(1);
             }}
-            className="rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900"
+            className="rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800"
           >
             <option value="">Todos os vendedores</option>
             {vendedores.map((v) => (
@@ -153,12 +153,12 @@ export default function PaginaMeusCroquis() {
       )}
 
       {itens.length === 0 && !erro ? (
-        <p className="py-8 text-center text-gray-600 dark:text-gray-300">Nenhum croqui encontrado.</p>
+        <p className="py-8 text-center text-gray-600 dark:text-neutral-300">Nenhum croqui encontrado.</p>
       ) : (
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
             <thead>
-              <tr className="border-b dark:border-gray-700">
+              <tr className="border-b dark:border-neutral-700">
                 <th className="py-2 pr-3">Cliente</th>
                 <th className="py-2 pr-3">Pedido</th>
                 <th className="py-2 pr-3">Tipo</th>
@@ -169,7 +169,7 @@ export default function PaginaMeusCroquis() {
             </thead>
             <tbody>
               {itens.map((item) => (
-                <tr key={item.id} className="border-b dark:border-gray-800">
+                <tr key={item.id} className="border-b dark:border-neutral-800">
                   <td className="py-2 pr-3">{item.cliente || "(sem cliente)"}</td>
                   <td className="py-2 pr-3">{item.numeroPedido || "—"}</td>
                   <td className="py-2 pr-3">{PRODUTOS[item.tipo as keyof typeof PRODUTOS]?.nome ?? item.tipo}</td>

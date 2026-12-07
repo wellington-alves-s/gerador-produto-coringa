@@ -112,12 +112,12 @@ export default function EtapaImagem() {
               type="button"
               onClick={gerarImagem}
               disabled={geracao?.status === "gerando"}
-              className="inline-flex items-center gap-2.5 rounded-xl border-2 border-red-700 bg-white px-5 py-3 text-base font-semibold text-red-700 shadow-md transition hover:bg-red-50 hover:shadow-lg disabled:opacity-40 dark:border-red-500 dark:bg-gray-900 dark:text-red-300 dark:hover:bg-red-950/40"
+              className="inline-flex items-center gap-2.5 rounded-xl border-2 border-red-700 bg-white px-5 py-3 text-base font-semibold text-red-700 shadow-md transition hover:bg-red-50 hover:shadow-lg disabled:opacity-40 dark:border-red-500 dark:bg-neutral-800 dark:text-red-300 dark:hover:bg-red-950/40"
             >
               <LogoGemini tamanho={24} />
               Gerar imagem
             </button>
-            <p className="mt-2 text-xs text-gray-600 dark:text-gray-400">
+            <p className="mt-2 text-xs text-gray-600 dark:text-neutral-400">
               Cria uma imagem de referência com IA a partir das especificações que você preencheu.
             </p>
           </div>
@@ -150,14 +150,14 @@ export default function EtapaImagem() {
           placeholder="Buscar por nome ou categoria..."
           value={termoBusca}
           onChange={(e) => setTermoBusca(e.target.value)}
-          className="mb-3 w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+          className="mb-3 w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
         />
         <div className="relative">
           <button
             type="button"
             onClick={() => rolarGaleria(-1)}
             aria-label="Rolar galeria para a esquerda"
-            className="absolute top-1/2 left-0 z-10 -translate-y-1/2 rounded-full border bg-white p-1 shadow dark:border-gray-700 dark:bg-gray-900"
+            className="absolute top-1/2 left-0 z-10 -translate-y-1/2 rounded-full border bg-white p-1 shadow dark:border-neutral-700 dark:bg-neutral-800"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
@@ -171,7 +171,7 @@ export default function EtapaImagem() {
               <div
                 key={item.id}
                 className={`relative flex h-full w-64 flex-shrink-0 flex-col rounded-md border p-2 ${
-                  estado.imagem.bibliotecaId === item.id ? "border-red-700" : "border-gray-200 dark:border-gray-700"
+                  estado.imagem.bibliotecaId === item.id ? "border-red-700" : "border-gray-200 dark:border-neutral-700"
                 }`}
               >
                 <button
@@ -188,7 +188,7 @@ export default function EtapaImagem() {
                   onClick={() => abrirEmTamanhoMaior(item)}
                   aria-label={`Ver ${item.nome} em tamanho maior`}
                   title="Visualizar completo"
-                  className="absolute top-1 right-1 rounded-full bg-white/90 p-1 shadow dark:bg-gray-900/90"
+                  className="absolute top-1 right-1 rounded-full bg-white/90 p-1 shadow dark:bg-neutral-800/90"
                 >
                   <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2}>
                     <path
@@ -206,7 +206,7 @@ export default function EtapaImagem() {
             type="button"
             onClick={() => rolarGaleria(1)}
             aria-label="Rolar galeria para a direita"
-            className="absolute top-1/2 right-0 z-10 -translate-y-1/2 rounded-full border bg-white p-1 shadow dark:border-gray-700 dark:bg-gray-900"
+            className="absolute top-1/2 right-0 z-10 -translate-y-1/2 rounded-full border bg-white p-1 shadow dark:border-neutral-700 dark:bg-neutral-800"
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />

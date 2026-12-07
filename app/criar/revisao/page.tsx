@@ -41,13 +41,13 @@ export default function EtapaRevisao() {
         <span className="mb-1 block text-sm font-medium">Informação adicional (opcional)</span>
         <textarea
           rows={2}
-          className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+          className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
           value={estado.pedido.notaAdicional}
           onChange={(e) => atualizarNotaAdicional(e.target.value)}
         />
       </label>
 
-      <details className="mb-6 rounded-md border p-4 dark:border-gray-700">
+      <details className="mb-6 rounded-md border p-4 dark:border-neutral-700">
         <summary className="cursor-pointer font-medium">
           Informações de compra (opcional — deixe em branco para a versão de aprovação do cliente)
         </summary>
@@ -55,7 +55,7 @@ export default function EtapaRevisao() {
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Fornecedor</span>
             <input
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.compra.fornecedor}
               onChange={(e) => atualizarCompra("fornecedor", e.target.value)}
             />
@@ -63,7 +63,7 @@ export default function EtapaRevisao() {
           <label className="block">
             <span className="mb-1 block text-sm font-medium">Custo</span>
             <input
-              className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+              className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
               value={estado.compra.custo}
               onChange={(e) => atualizarCompra("custo", e.target.value)}
             />

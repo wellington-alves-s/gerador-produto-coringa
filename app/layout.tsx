@@ -45,7 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+      <body className="min-h-full flex flex-col bg-white text-gray-900 dark:bg-neutral-900 dark:text-neutral-100">
         <header className="flex items-center justify-between border-b-2 border-red-700 bg-black px-4 py-3">
           <MarcaInicio />
           <div className="flex items-center gap-4">

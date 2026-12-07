@@ -34,7 +34,7 @@ export default function EtapaTipo() {
     <div>
       <div className="mb-8 text-center">
         <h1 className="mb-2 text-3xl font-semibold">Produto Coringa</h1>
-        <p className="text-gray-600 dark:text-gray-300">
+        <p className="text-gray-600 dark:text-neutral-300">
           Gere a encomenda especial de portas, esquadrias e outros produtos sob medida da Madel.
         </p>
       </div>
@@ -50,7 +50,7 @@ export default function EtapaTipo() {
             className={`rounded-lg border p-4 text-left transition ${
               estado.tipo === produto.id
                 ? "border-red-700 bg-red-50 dark:bg-red-950/40"
-                : "border-gray-200 dark:border-gray-700"
+                : "border-gray-200 dark:border-neutral-700 dark:bg-neutral-800/60"
             }`}
           >
             {produto.nome}

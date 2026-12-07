@@ -52,7 +52,7 @@ export default function EtapaResultado() {
         <button
           type="button"
           onClick={() => router.push("/criar/tipo")}
-          className="rounded-md border px-5 py-2 dark:border-gray-700"
+          className="rounded-md border px-5 py-2 dark:border-neutral-700"
         >
           Começar
         </button>

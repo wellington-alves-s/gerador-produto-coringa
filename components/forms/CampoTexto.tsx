@@ -11,7 +11,7 @@ export function CampoTexto({ campo, valor, aoAlterar, erro }: Props) {
         {campo.label} {campo.obrigatorio && <span className="text-red-700">*</span>}
       </span>
       <input
-        className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100"
+        className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800 dark:text-neutral-100"
         value={valor}
         onChange={(e) => aoAlterar(e.target.value)}
       />

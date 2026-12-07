@@ -45,7 +45,7 @@ export default function PaginaLogin() {
             autoComplete="username"
             autoCapitalize="none"
             required
-            className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900"
+            className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800"
           />
         </label>
         <label className="block">
@@ -56,7 +56,7 @@ export default function PaginaLogin() {
             onChange={(e) => setSenha(e.target.value)}
             autoComplete="current-password"
             required
-            className="w-full rounded-md border px-3 py-2 dark:border-gray-700 dark:bg-gray-900"
+            className="w-full rounded-md border px-3 py-2 dark:border-neutral-700 dark:bg-neutral-800"
           />
         </label>
         {erro && (
