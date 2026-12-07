@@ -29,4 +29,8 @@ export const COMANDOS_ESQUEMA: string[] = [
     falhas INT NOT NULL,
     desde TIMESTAMPTZ NOT NULL
   )`,
+  `ALTER TABLE usuarios ENABLE ROW LEVEL SECURITY`,
+  `ALTER TABLE croquis ENABLE ROW LEVEL SECURITY`,
+  `ALTER TABLE configuracoes ENABLE ROW LEVEL SECURITY`,
+  `ALTER TABLE tentativas_login ENABLE ROW LEVEL SECURITY`,
 ];
