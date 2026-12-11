@@ -3,12 +3,12 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import PaginaLogin from "./page";
 
-const push = vi.fn();
-vi.mock("next/navigation", () => ({ useRouter: () => ({ push, refresh: vi.fn() }) }));
+const assign = vi.fn();
 
 const fetchMock = vi.fn();
 beforeEach(() => {
-  push.mockClear();
+  assign.mockClear();
+  vi.stubGlobal("location", { assign });
   fetchMock.mockReset();
   vi.stubGlobal("fetch", fetchMock);
 });
@@ -22,21 +22,22 @@ async function preencherEEnviar() {
 }
 
 describe("Página de login", () => {
-  it("envia usuário e senha e vai para o assistente", async () => {
+  // Navegação completa, não router.push: o Next guarda o redirecionamento para /login que pré-carregou sem sessão.
+  it("envia usuário e senha e vai para o assistente recarregando a página", async () => {
     fetchMock.mockResolvedValue({ ok: true, status: 200, json: async () => ({}) });
     await preencherEEnviar();
     expect(fetchMock).toHaveBeenCalledWith(
       "/api/login",
       expect.objectContaining({ method: "POST", body: JSON.stringify({ usuario: "ana", senha: "senha-da-ana" }) })
     );
-    expect(push).toHaveBeenCalledWith("/criar/tipo");
+    expect(assign).toHaveBeenCalledWith("/criar/tipo");
   });
 
   it("mostra a mensagem do servidor quando as credenciais estão erradas e não navega", async () => {
     fetchMock.mockResolvedValue({ ok: false, status: 401, json: async () => ({ erro: "Usuário ou senha inválidos" }) });
     await preencherEEnviar();
     expect(await screen.findByText("Usuário ou senha inválidos")).toBeInTheDocument();
-    expect(push).not.toHaveBeenCalled();
+    expect(assign).not.toHaveBeenCalled();
   });
 
   it("mostra o aviso de muitas tentativas (429)", async () => {

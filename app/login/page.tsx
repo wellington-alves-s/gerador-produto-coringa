@@ -1,10 +1,8 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { useRouter } from "next/navigation";
 
 export default function PaginaLogin() {
-  const router = useRouter();
   const [usuario, setUsuario] = useState("");
   const [senha, setSenha] = useState("");
   const [erro, setErro] = useState<string | null>(null);
@@ -21,7 +19,9 @@ export default function PaginaLogin() {
         body: JSON.stringify({ usuario, senha }),
       });
       if (r.ok) {
-        router.push("/criar/tipo");
+        // Navegação completa: router.push reusaria o redirecionamento para /login pré-carregado antes da sessão existir.
+        // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+        window.location.assign("/criar/tipo");
         return;
       }
       const corpo = await r.json().catch(() => ({}));
